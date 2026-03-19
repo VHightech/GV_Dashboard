@@ -1,8 +1,9 @@
 // src/api/dataService.js
 import axios from 'axios';
+import { API_BASE_URL } from '../config';
 
 const apiClient = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL,
+  baseURL: `${API_BASE_URL}/api`,
 });
 
 export const fetchData = async () => {
